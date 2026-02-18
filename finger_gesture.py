@@ -1,9 +1,11 @@
+# AUTHOR :- SRIKANTH KADIMI
+# PROJECT :- FINGER_GESTURE
 import cv2
 import mediapipe as mp
 import serial
 import time
 
-arduino = serial.Serial('COM3', 9600)
+arduino = serial.Serial('COM3', 9600) # depends on 'COM port' cable
 time.sleep(2)
 
 mp_hands = mp.solutions.hands
@@ -70,4 +72,5 @@ while True:
 cap.release()
 cv2.destroyAllWindows()
 arduino.close()
+
 
